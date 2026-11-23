@@ -5,7 +5,7 @@ size: S
 origin: done/073-macos-bundle-start-up-smoke-test.md
 created: 2026-11-16
 milestone: M4 macOS
-hub-action: personal/projects/mboxer/actions/2026-11-16-macos-27-no-window-at-start.md
+hub-action: work/projects/mboxer/actions/2026-11-16-macos-27-no-window-at-start.md
 ---
 
 # No window at start on macOS 27.0.1: the app runs with its Dock icon only
